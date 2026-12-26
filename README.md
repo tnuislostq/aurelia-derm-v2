@@ -1,11 +1,12 @@
-# Aurelia Derm (v2)
+# Aurelia Derm — The Skin Consultation
 
-Redesigned standalone demo website for **Aurelia Derm**, rebuilt from the earlier live static site with clearer copy, honest sample labels, and interactive patient flows.
+Standalone demo website for **Aurelia Derm**, designed around **"the skin consultation"** visual direction: mineral white (`#F3F5F4`), aubergine (`#2E1A2F`), and iris (`#6F5AA8`), paired with **Gloock** headings and **Figtree** body text.
 
-## Key Improvements
-- **Honest sample data & labels:** Sample figures (`18,000+`, `1,420 reviews`) labeled directly beside the numbers; removed third-party partner brands (`Candela`, `Allergan`, etc.), `pain-free` / `US-FDA` claims, and changed the chat widget to `Demo chat`.
-- **Simplified layout & copy:** Clear headline (*"Skin and hair care, planned by dermatologists"*), plain wording (`clinic`, `written plan`), removed step prefixes on trust pillars, and merged specialties and concerns into one section.
-- **Interactive face & scalp map:** Placed directly after the hero — tap an area, pick a concern, and inspect the matched clinic suite, doctor, plan, and price.
-- **Smart booking & dynamic slots:** Selections carry straight into the booking modal; dates and time slots vary by doctor and branch (`Hyderabad — Jubilee Hills`, `Bengaluru — Indiranagar`, `Online Video Consult`), greying out past and taken times.
-- **Mobile side-by-side plan comparison:** Compares all three plans side by side cleanly on mobile and desktop.
-- **Booking summary & calendar export:** Generates a unique `AD-YYYYMMDD-XXXX` reference number saved locally, with `.ics` download and Google Calendar quick link.
+Live site: https://tnuislostq.github.io/aurelia-derm-v2/
+
+## Highlights
+- **Showpiece interactive face & scalp map:** Placed directly beside the hero headline on desktop (and right below it on mobile). Tapping any area glows in iris, gently zooms the illustration to that region, and slides in the matched suite, doctor, plan, and price.
+- **Open, boxless layout:** Fewer cards, more breathing room, hairline dividers, editorial studio portraits for all three sample dermatologists, and one unified side-by-side plan comparison table where selecting any column highlights it across the entire table.
+- **3-step sliding booking modal:** Carries choices straight from the map, plans, or doctor portraits; slides forward and back between steps; varies demo slots by doctor and branch (greying out past, taken, and booked times); and draws an animated checkmark tick on confirmation with a unique `AD-YYYYMMDD-XXXX` reference and `.ics` / Google Calendar export.
+- **Motion & accessibility:** Focused 200–400 ms CSS transitions with full `prefers-reduced-motion: reduce` support.
+- **Honest demo labeling:** Sample figures and fictional reviews labeled near the numbers, `Demo chat` label, and `demo slots` wording throughout.
